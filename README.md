@@ -1840,3 +1840,9 @@ X ∈ R^(N × T × F)
 ```
 
 while keeping graph topology and temporal features inside Neo4j.
+
+---
+
+# License
+
+Licensed under the [Apache License, Version 2.0](LICENSE).
